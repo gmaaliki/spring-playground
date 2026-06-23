@@ -1,0 +1,6 @@
+spring:
+    application:
+        name: latihan-api
+
+jwt:
+    secret: my-super-secret-key-at-least-32-characters
